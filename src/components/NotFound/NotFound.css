@@ -1,0 +1,32 @@
+.not-found {
+  width: 100%;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found__title {
+  margin: 0px;
+  font-size: 124px;
+  font-weight: bold;
+}
+
+.not-found__subtitle {
+  margin: 0px;
+  font-size: 24px;
+}
+
+.not-found__home-link {
+  text-decoration: none;
+  padding: 10px 15px;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 12px;
+  color: white;
+  transition: transform 0.5s ease-in-out;
+}
+.not-found__home-link:hover {
+  text-decoration: underline;
+  transform: translateY(-5px);
+}

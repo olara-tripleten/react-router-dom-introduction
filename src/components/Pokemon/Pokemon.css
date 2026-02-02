@@ -1,0 +1,12 @@
+.pokemon {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pokemon__details-button {
+  background-color: transparent;
+  border: 0px;
+  padding: 0px;
+  text-decoration: underline;
+  cursor: pointer;
+}

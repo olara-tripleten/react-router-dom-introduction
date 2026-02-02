@@ -1,0 +1,41 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nav__links {
+  display: flex;
+  gap: 5px;
+  list-style: none;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: black;
+}
+
+.nav__link_active {
+  text-decoration: underline;
+  color: brown;
+}
+
+.nav__home-button {
+  font-size: 18px;
+  background-color: transparent;
+  border: 0px;
+  padding: 5px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.nav__home-button:before {
+  content: "";
+  background-image: url(../../assets/atom.svg);
+  width: 20px;
+  height: 20px;
+  display: block;
+  background-size: cover;
+}
